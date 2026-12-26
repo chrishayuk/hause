@@ -22,6 +22,8 @@ seo.ts         JSON-LD builders — WebSite, TechArticle, BreadcrumbList, Define
 cite.ts        CitationRecord, the formatters (plain, BibTeX, APA, CSL-JSON) and
                citationMeta() for the head
 sound.ts       the synthesized palette — tick, swap, settle, refuse
+code.ts        what a prompt is and what the copy button copies
+code.css       one look for CodeBlock, Snippet and Terminal
 figure.ts      the figure hand — hatch, reducedMotion, useInView
 scripts/
   readme.ts           writes this file's lists and package.json's description
@@ -29,6 +31,8 @@ scripts/
 components/
   Reveal.tsx          scroll-triggered reveal wrapper
   StatusMark.tsx       word + dot status indicator
+  CodeBlock.tsx        code or commands with a copy button, to put anywhere;
+                       Snippet is this with a kicker, on the grid
   EvidenceTable.tsx    recorded values, units, baselines and explicit missingness
   MeasurementTrace.tsx measured tracks, stage selection and coordinated replay
   FieldNotes.tsx       native disclosure and CitationScope for fragment navigation
