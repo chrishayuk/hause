@@ -22,7 +22,7 @@
 	--color-accent: #b5651d;
 
 	/* Semantic status — small marks, never badges */
-	--color-status-open: var(--color-graphite);
+	--color-status-open: currentColor; /* reads on either ground, and inside an inverted section */
 	--color-status-ongoing: var(--color-accent);
 	--color-status-supported: #4f7a5b;
 	--color-status-refuted: #a3432f;
