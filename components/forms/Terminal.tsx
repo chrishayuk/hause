@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { tick, refuse } from "../../sound";
+import "../../code.css";
 
 /**
  * TERMINAL — a query surface as an instrument.
@@ -265,13 +266,13 @@ export function Terminal({
 								<a
 									key={i}
 									href={l.href}
-									className="voice-evidence text-[12px] sm:text-[13px] leading-relaxed whitespace-pre-wrap w-fit border-b pb-0.5"
+									className="hause-code-text whitespace-pre-wrap [overflow-wrap:anywhere] w-fit border-b pb-0.5"
 									style={{ ...style, borderColor: "var(--color-accent)" }}
 								>
 									{l.text}
 								</a>
 							) : (
-								<p key={i} className="voice-evidence text-[12px] sm:text-[13px] leading-relaxed whitespace-pre-wrap" style={style}>
+								<p key={i} className="hause-code-text whitespace-pre-wrap [overflow-wrap:anywhere]" style={style}>
 									{l.text}
 								</p>
 							);
@@ -284,7 +285,7 @@ export function Terminal({
 						}}
 						className="flex gap-2 mt-2"
 					>
-						<span className="voice-evidence text-[13px]" style={{ color: "var(--color-accent)" }}>
+						<span className="hause-code-text" style={{ color: "var(--color-accent)" }}>
 							{prompt}
 						</span>
 						<input
@@ -294,7 +295,7 @@ export function Terminal({
 							aria-label="Terminal input"
 							autoComplete="off"
 							spellCheck={false}
-							className="voice-evidence text-[13px] flex-1 bg-transparent outline-none"
+							className="hause-code-text min-w-0 flex-1 bg-transparent outline-none"
 							style={{ color: "var(--color-white)", caretColor: "var(--color-accent)" }}
 						/>
 					</form>
@@ -307,7 +308,7 @@ export function Terminal({
 							key={s}
 							onClick={() => void run(s)}
 							disabled={busy}
-							className="voice-evidence text-[11px] px-3 py-1.5 border opacity-70 hover:opacity-100 disabled:opacity-30"
+							className="voice-evidence text-[13px] text-left break-words min-w-0 min-h-11 px-3 py-1.5 border opacity-80 hover:opacity-100 disabled:opacity-30"
 							style={{ borderColor: "var(--color-mist)" }}
 						>
 							{s}
@@ -315,7 +316,7 @@ export function Terminal({
 					))}
 					<button
 						onClick={reset}
-						className="voice-evidence text-[11px] px-3 py-1.5 border opacity-70 hover:opacity-100 ml-auto"
+						className="voice-evidence text-[13px] min-h-11 px-3 py-1.5 border opacity-80 hover:opacity-100 ml-auto"
 						style={{ borderColor: "var(--color-accent)", color: "var(--color-accent)" }}
 						aria-label="Clear the terminal"
 					>
